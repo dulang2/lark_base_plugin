@@ -1,0 +1,31 @@
+{
+  "name": "Vue Template",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "vite",
+    "start": "vite",
+    "build": "vite build",
+    "preview": "vite preview --port 4173"
+  },
+  "output": "dist",
+  "dependencies": {
+    "@lark-base-open/js-sdk": "0.4.0",
+    "@mapbox/node-pre-gyp": "^1.0.11",
+    "highlight.js": "^11.11.1",
+    "json5": "^2.2.3",
+    "marked": "^16.0.0",
+    "node-opencc": "^2.0.1",
+    "reset-css": "^5.0.1",
+    "vue": "^3.2.37",
+    "vue-i18n": "^9.4.1",
+    "vue-router": "^4.5.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.3.0",
+    "@vitejs/plugin-vue": "^3.0.1",
+    "element-plus": "^2.11.1",
+    "unplugin-auto-import": "^0.16.4",
+    "unplugin-vue-components": "^0.25.1",
+    "vite": "^3.0.1"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "label": {
+    "base": "Table",
+    "view": "View",
+    "field": "Field",
+    "current": "Current Content",
+    "preview": "Preview",
+    "write": "Write",
+    "toolbox": "Toolbox"
+  },
+  "subtitle": {
+    "toolbox": "Aggregate multi-tools in one place to boost productivity"
+  },
+  "placeholder": {
+    "base": "Select a table",
+    "view": "Select a view",
+    "field": "Select a field",
+    "noContent": "No content",
+    "edit": "Enter Markdown here..."
+  },
+  "tips": {
+    "selectFirst": "Please select a cell first",
+    "navigationError": "Navigation failed, please try again",
+    "noTable": "Cannot get current table",
+    "noView": "Cannot get current view",
+    "navigation": "Use arrow buttons to navigate cells",
+    "noCellSelected": "No cell selected, cannot save",
+    "noPermission": "You do not have edit permission",
+    "notTextField": "The current field is not a text field and cannot be edited",
+    "saveSuccess": "Saved successfully",
+    "saveFailed": "Save failed, please try again"
+  },
+  "button": {
+    "save": "Save"
+  },
+  "tools": {
+    "markdown": {
+      "title": "Markdown",
+      "desc": "Sidebar markdown preview & edit"
+    }
+  }
+}

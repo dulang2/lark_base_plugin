@@ -1,0 +1,42 @@
+{
+  "label": {
+    "base": "データテーブル",
+    "view": "ビュー",
+    "field": "フィールド",
+    "current": "現在選択されているセルデータ",
+    "preview": "プレビュー",
+    "write": "編集",
+    "toolbox": "ツールボックス"
+  },
+  "subtitle": {
+    "toolbox": "複数の機能を一箇所に集約し、生産性を向上"
+  },
+  "placeholder": {
+    "base": "データテーブルを選択してください",
+    "view": "ビューを選択してください",
+    "field": "フィールドを選択してください",
+    "noContent": "内容がありません",
+    "edit": "ここに Markdown を入力してください..."
+  },
+  "tips": {
+    "selectFirst": "最初にセルを選択してください",
+    "navigationError": "ナビゲーションに失敗しました。もう一度お試しください",
+    "noTable": "現在のデータテーブルを取得できません",
+    "noView": "現在のビューを取得できません",
+    "navigation": "矢印ボタンでセルを移動します",
+    "noCellSelected": "セルが選択されていないため、保存できません",
+    "noPermission": "編集権限がありません",
+    "notTextField": "現在のフィールドはテキスト型ではないため、編集できません",
+    "saveSuccess": "保存に成功しました",
+    "saveFailed": "保存に失敗しました。もう一度お試しください"
+  },
+  "button": {
+    "save": "保存"
+  },
+  "tools": {
+    "markdown": {
+      "title": "Markdown",
+      "desc": "サイドバーでの Markdown プレビューと編集"
+    }
+  }
+}

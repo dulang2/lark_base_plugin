@@ -1,0 +1,42 @@
+{
+  "label": {
+    "base": "数据表",
+    "view": "视图",
+    "field": "字段",
+    "current": "当前内容",
+    "preview": "预览",
+    "write": "编辑",
+    "toolbox": "工具箱"
+  },
+  "subtitle": {
+    "toolbox": "将多功能聚合于一处，提升工作效率"
+  },
+  "placeholder": {
+    "base": "请选择数据表",
+    "view": "请选择视图",
+    "field": "请选择字段",
+    "noContent": "暂无内容",
+    "edit": "在此输入 Markdown 内容..."
+  },
+  "tips": {
+    "selectFirst": "请先选择一个单元格",
+    "navigationError": "导航失败，请重试",
+    "noTable": "无法获取当前数据表",
+    "noView": "无法获取当前视图",
+    "navigation": "使用箭头按钮导航单元格",
+    "noCellSelected": "未选择单元格，无法保存",
+    "noPermission": "当前无编辑权限",
+    "notTextField": "当前字段不是文本类型，无法编辑",
+    "saveSuccess": "保存成功",
+    "saveFailed": "保存失败，请重试"
+  },
+  "button": {
+    "save": "保存"
+  },
+  "tools": {
+    "markdown": {
+      "title": "Markdown",
+      "desc": "侧边栏 Markdown 预览与编辑"
+    }
+  }
+}
